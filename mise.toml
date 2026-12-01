@@ -1,0 +1,25 @@
+[tools]
+java = "27"
+
+[env]
+_.file = ".env"
+
+[tasks.dev]
+description = "Start the Spring Boot server"
+run = "./gradlew bootRun"
+
+[tasks.start]
+description = "Start the Spring Boot server"
+run = "./gradlew bootRun"
+
+[tasks.test]
+description = "Run JUnit test suite"
+run = "./gradlew test"
+
+[tasks.build]
+description = "Build the executable JAR in ./build/libs"
+run = "./gradlew build"
+
+[tasks.clean]
+description = "Clean the Gradle build directory"
+run = "./gradlew clean"
